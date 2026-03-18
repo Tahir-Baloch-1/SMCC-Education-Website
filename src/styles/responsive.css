@@ -1,0 +1,246 @@
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-buttons {
+    flex-direction: column;
+  }
+  
+  .hero-buttons .btn {
+    width: 100%;
+  }
+  
+  .nav-menu {
+    position: fixed;
+    top: 5rem;
+    left: 0;
+    right: 0;
+    background-color: white;
+    flex-direction: column;
+    padding: 2rem;
+    box-shadow: var(--box-shadow);
+    border-bottom: 1px solid var(--gray-200);
+    display: none;
+  }
+  
+  .dark .nav-menu {
+    background-color: var(--background-dark);
+    border-color: var(--gray-800);
+  }
+  
+  .nav-menu.active {
+    display: flex;
+  }
+  
+  .menu-toggle {
+    display: block;
+  }
+  
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .why-choose-right {
+    grid-template-columns: 1fr;
+  }
+  
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .auth-left {
+    display: none;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .location-wrapper {
+    width: 100%;
+  }
+  
+  .event-card {
+    height: 16rem;
+  }
+  
+  .blog-posts.list .blog-card {
+    flex-direction: column;
+  }
+  
+  .blog-posts.list .blog-card img {
+    width: 100%;
+    height: 14rem;
+  }
+  
+  .timeline-left .timeline-content,
+  .timeline-right .timeline-content {
+    width: 100%;
+    padding: 0;
+    text-align: left;
+  }
+}
+
+/* Small devices (portrait tablets and large phones, 600px to 768px) */
+@media only screen and (min-width: 601px) and (max-width: 768px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+  
+  .courses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .why-choose-right {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .events-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .blog-posts.grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Medium devices (landscape tablets, 768px to 992px) */
+@media only screen and (min-width: 769px) and (max-width: 992px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Large devices (laptops/desktops, 992px to 1200px) */
+@media only screen and (min-width: 993px) and (max-width: 1200px) {
+  .container {
+    padding: 0 2rem;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}
+
+/* Print styles */
+@media print {
+  .header,
+  .footer,
+  .btn,
+  .hero-buttons,
+  .cta-buttons,
+  .menu-toggle,
+  .view-toggle {
+    display: none !important;
+  }
+  
+  body {
+    background-color: white;
+    color: black;
+  }
+  
+  a {
+    text-decoration: none;
+    color: black;
+  }
+  
+  .hero-section,
+  .about-hero,
+  .courses-hero,
+  .community-hero {
+    padding: 2rem 0;
+  }
+  
+  .hero-title,
+  .about-hero-content h1,
+  .courses-hero-content h1,
+  .community-hero-content h1 {
+    color: black;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .btn:hover {
+    transform: none;
+  }
+  
+  .course-card:hover {
+    transform: none;
+  }
+  
+  .course-card:hover .course-image img {
+    transform: none;
+  }
+  
+  .social-item:hover {
+    transform: none;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  :root {
+    --primary: #0000ff;
+    --gray-100: #ffffff;
+    --gray-900: #000000;
+  }
+  
+  .btn {
+    border: 2px solid currentColor;
+  }
+  
+  .hero-badge {
+    border: 2px solid var(--primary);
+  }
+  
+  .course-card,
+  .testimonial-card,
+  .benefit-card,
+  .info-card {
+    border: 2px solid currentColor;
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  .badge-dot::before {
+    animation: none;
+  }
+  
+  .course-card:hover .course-image img,
+  .event-card:hover img,
+  .story-card:hover .story-image img {
+    transform: none;
+  }
+}
